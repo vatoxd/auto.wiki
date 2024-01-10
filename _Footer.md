@@ -16,6 +16,7 @@ int max_2d(const int size, int array[][size]) {
 	}
 	return max;
 }
+
 //VOWELS COUNT
 int vowels_count(const int rows, const int cols, char string[][cols]) {
 	if (string == NULL) {
@@ -36,6 +37,7 @@ int vowels_count(const int rows, const int cols, char string[][cols]) {
 	}
 return count;
 }
+
 //IS_IN_ARRAY_2D
 
 int is_in_array_2d(const int num, const int size, int array[][size]) {
@@ -51,6 +53,7 @@ int is_in_array_2d(const int num, const int size, int array[][size]) {
 	}
 return 0; // Číslo num sa nenachádza v poli
 }
+
 
 //LARGEST LINE
 
@@ -72,6 +75,7 @@ int largest_line(const int size, int array[][size]) {
 	}
 	return maxLine;
 }
+
 //COUNT ZEROES
 
 int count_zeroes_2d(const int size, int array[][size]) {
@@ -89,6 +93,7 @@ int count_zeroes_2d(const int size, int array[][size]) {
 	return count;
 }
 
+
 //SWAP SIGN 2D
 	
 void swap_sign_2d(const int size, int array[][size]) {
@@ -102,6 +107,7 @@ void swap_sign_2d(const int size, int array[][size]) {
 		}
 	}
 }
+
 int largest_col(const int size, int array[][size]) {
     if (array == NULL) {
         return -1;
@@ -121,6 +127,7 @@ int largest_col(const int size, int array[][size]) {
     }
     return col;
 }
+
 
 
 int main() {
