@@ -8,6 +8,7 @@ int count_whites(const char string[]){
  	if (string == NULL){
  		return -1; 
  	} 
+
  	for (int i = 0; i < strlen(string); i++){ 
  		if (string[i] == ' '|| string[i] == '\t' || string[i] == '\n' ) { result = result +1; }
  		} 
