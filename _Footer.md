@@ -65,6 +65,7 @@ int is_vowel(const char c) {
       c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U') {
     return 1;
   }
+
   else {
     return 0;
   }
@@ -104,11 +105,13 @@ char make_direction(const char karel) {
 }
 
 int is_prime(const int num) {
+
     if (num <= 1) return 0;
     for (int i = 2; i * i <= num; i++) {
         if (num % i == 0) 
         	return 0;
     }
+
     return 1;
 }
 
